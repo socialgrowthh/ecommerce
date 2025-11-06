@@ -1,0 +1,371 @@
+/* ============================================
+   RAWSIDE Business Canvas – Estilos
+   ============================================ */
+
+/* Variables de marca */
+:root {
+  --color-bg: #0D0D0D;
+  --color-text: #FFFFFF;
+  --color-accent: #A6FF00;
+  --color-gray-1: #1A1A1A;
+  --color-gray-2: #2A2A2A;
+  --color-gray-3: #3A3A3A;
+  --font-title: 'Arial Black', 'Arial Bold', sans-serif;
+  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Reset y base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  font-size: 11pt;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Estilos de impresión */
+@media print {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  section {
+    page-break-inside: avoid;
+    page-break-after: always;
+  }
+
+  .canvas {
+    page-break-after: auto;
+  }
+
+  .canvas-grid {
+    page-break-inside: avoid;
+  }
+
+  .benchmarking {
+    page-break-before: always;
+  }
+
+  .table-wrapper {
+    page-break-inside: avoid;
+  }
+
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+}
+
+/* ============================================
+   PORTADA
+   ============================================ */
+.portada {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 40px;
+  position: relative;
+  border: 1px solid var(--color-gray-2);
+}
+
+.portada__logo {
+  margin-bottom: 60px;
+}
+
+.portada__logo img {
+  width: 180px;
+  height: auto;
+}
+
+.portada__titulo {
+  font-family: var(--font-title);
+  font-size: 32pt;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+.portada__marca {
+  font-family: var(--font-title);
+  font-size: 64pt;
+  color: var(--color-accent);
+  letter-spacing: 8px;
+  margin-bottom: 80px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.portada__meta {
+  margin-bottom: 60px;
+  line-height: 2;
+}
+
+.meta__modulo,
+.meta__curso,
+.meta__grupo,
+.meta__fecha {
+  font-size: 12pt;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.meta__integrantes {
+  margin-top: 20px;
+  font-size: 11pt;
+  color: #CCCCCC;
+}
+
+.meta__integrantes p {
+  margin: 4px 0;
+}
+
+.portada__footer {
+  position: absolute;
+  bottom: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+  font-size: 10pt;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+/* ============================================
+   SECCIONES GENERALES
+   ============================================ */
+section {
+  padding: 60px 40px;
+  position: relative;
+}
+
+.section-label {
+  font-family: var(--font-title);
+  font-size: 14pt;
+  color: var(--color-accent);
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+  font-weight: 900;
+}
+
+.section-title {
+  font-family: var(--font-title);
+  font-size: 28pt;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  border-bottom: 2px solid var(--color-gray-2);
+  padding-bottom: 16px;
+  font-weight: 900;
+}
+
+.subsection-title {
+  font-family: var(--font-title);
+  font-size: 14pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 40px 0 20px 0;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+/* ============================================
+   INTRODUCCIÓN
+   ============================================ */
+.introduccion {
+  border-top: 1px solid var(--color-gray-2);
+}
+
+.intro-content {
+  font-size: 11pt;
+  line-height: 1.8;
+  text-align: justify;
+  max-width: 900px;
+  color: #E0E0E0;
+}
+
+/* ============================================
+   BUSINESS MODEL CANVAS
+   ============================================ */
+.canvas {
+  border-top: 1px solid var(--color-gray-2);
+}
+
+.canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.canvas-block {
+  background-color: var(--color-gray-1);
+  border: 1px solid var(--color-gray-3);
+  padding: 20px;
+  min-height: 200px;
+}
+
+.canvas-block.span-2 {
+  grid-column: span 2;
+}
+
+.canvas-block.span-3 {
+  grid-column: span 3;
+}
+
+.block-title {
+  font-family: var(--font-title);
+  font-size: 11pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-accent);
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--color-gray-3);
+  padding-bottom: 8px;
+  font-weight: 700;
+}
+
+.block-list {
+  list-style: none;
+}
+
+.block-list li {
+  font-size: 9pt;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  padding-left: 16px;
+  position: relative;
+  color: #CCCCCC;
+}
+
+.block-list li:before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+/* ============================================
+   BENCHMARKING
+   ============================================ */
+.benchmarking {
+  border-top: 1px solid var(--color-gray-2);
+}
+
+.bench-intro {
+  font-size: 10pt;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  color: #E0E0E0;
+  text-align: justify;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 40px;
+}
+
+.bench-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+  background-color: var(--color-gray-1);
+}
+
+.bench-table thead {
+  background-color: var(--color-gray-2);
+}
+
+.bench-table th {
+  padding: 12px 10px;
+  text-align: left;
+  font-family: var(--font-title);
+  text-transform: uppercase;
+  font-size: 8pt;
+  letter-spacing: 1px;
+  color: var(--color-accent);
+  border: 1px solid var(--color-gray-3);
+  font-weight: 700;
+}
+
+.bench-table td {
+  padding: 12px 10px;
+  border: 1px solid var(--color-gray-3);
+  vertical-align: top;
+  color: #CCCCCC;
+  line-height: 1.5;
+}
+
+.bench-table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.bench-table tbody tr:last-child td {
+  font-weight: bold;
+  background-color: var(--color-gray-2);
+  color: var(--color-accent);
+}
+
+/* Matriz */
+.matriz-title {
+  margin-top: 60px;
+}
+
+.matriz-container {
+  background-color: var(--color-gray-1);
+  border: 1px solid var(--color-gray-3);
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+#matriz-canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+.matriz-insights {
+  font-size: 10pt;
+  line-height: 1.7;
+  color: #E0E0E0;
+  font-style: italic;
+  padding: 20px;
+  background-color: var(--color-gray-1);
+  border-left: 3px solid var(--color-accent);
+  margin-top: 20px;
+}
+
+/* Conclusión */
+.conclusion {
+  margin-top: 60px;
+  padding: 30px;
+  background-color: var(--color-gray-1);
+  border: 1px solid var(--color-accent);
+}
+
+.conclusion-content {
+  font-size: 10pt;
+  line-height: 1.8;
+  text-align: justify;
+  color: #E0E0E0;
+}

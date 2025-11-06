@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAWSIDE – Business Model Canvas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- PORTADA -->
+  <section class="portada">
+    <div class="portada__logo">
+      <img src="assets/logo-rawside.svg" alt="RAWSIDE Logo">
+    </div>
+    <h1 class="portada__titulo">Plan de negocio</h1>
+    <div class="portada__marca">RAWSIDE</div>
+    <div class="portada__meta">
+      <p class="meta__modulo" id="meta-modulo"></p>
+      <p class="meta__curso" id="meta-curso"></p>
+      <p class="meta__grupo" id="meta-grupo"></p>
+      <div class="meta__integrantes" id="meta-integrantes"></div>
+      <p class="meta__fecha" id="meta-fecha"></p>
+    </div>
+    <div class="portada__footer">
+      <span class="tag">RAW</span>
+      <span class="tag">SIDE</span>
+    </div>
+  </section>
+
+  <!-- INTRODUCCIÓN -->
+  <section class="introduccion">
+    <div class="section-label">01</div>
+    <h2 class="section-title" id="intro-titulo"></h2>
+    <div class="intro-content" id="intro-contenido"></div>
+  </section>
+
+  <!-- BUSINESS MODEL CANVAS -->
+  <section class="canvas">
+    <div class="section-label">02</div>
+    <h2 class="section-title">Business Model Canvas</h2>
+
+    <div class="canvas-grid">
+      <!-- Fila 1 -->
+      <div class="canvas-block span-2" id="block-socios">
+        <h3 class="block-title">Socios Clave</h3>
+        <ul class="block-list"></ul>
+      </div>
+      <div class="canvas-block" id="block-actividades">
+        <h3 class="block-title">Actividades Clave</h3>
+        <ul class="block-list"></ul>
+      </div>
+      <div class="canvas-block" id="block-propuesta">
+        <h3 class="block-title">Propuesta de Valor</h3>
+        <ul class="block-list"></ul>
+      </div>
+      <div class="canvas-block" id="block-relaciones">
+        <h3 class="block-title">Relaciones con Clientes</h3>
+        <ul class="block-list"></ul>
+      </div>
+      <div class="canvas-block span-2" id="block-segmentos">
+        <h3 class="block-title">Segmentos de Clientes</h3>
+        <ul class="block-list"></ul>
+      </div>
+
+      <!-- Fila 2 -->
+      <div class="canvas-block span-2" id="block-recursos">
+        <h3 class="block-title">Recursos Clave</h3>
+        <ul class="block-list"></ul>
+      </div>
+      <div class="canvas-block span-2" id="block-canales">
+        <h3 class="block-title">Canales</h3>
+        <ul class="block-list"></ul>
+      </div>
+
+      <!-- Fila 3 -->
+      <div class="canvas-block span-3" id="block-costes">
+        <h3 class="block-title">Estructura de Costes</h3>
+        <ul class="block-list"></ul>
+      </div>
+      <div class="canvas-block span-3" id="block-ingresos">
+        <h3 class="block-title">Fuentes de Ingresos</h3>
+        <ul class="block-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENCHMARKING -->
+  <section class="benchmarking">
+    <div class="section-label">03</div>
+    <h2 class="section-title" id="bench-titulo"></h2>
+    <p class="bench-intro" id="bench-intro"></p>
+
+    <!-- Tabla comparativa -->
+    <h3 class="subsection-title">Comparativa de competidores</h3>
+    <div class="table-wrapper">
+      <table class="bench-table" id="bench-table">
+        <thead>
+          <tr>
+            <th>Marca</th>
+            <th>Propuesta de Valor</th>
+            <th>Precio</th>
+            <th>Estrategia</th>
+            <th>UX/Checkout</th>
+            <th>Devoluciones</th>
+            <th>Envío</th>
+            <th>Comunidad</th>
+          </tr>
+        </thead>
+        <tbody id="bench-tbody">
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Matriz comparativa -->
+    <h3 class="subsection-title matriz-title" id="matriz-titulo"></h3>
+    <div class="matriz-container">
+      <canvas id="matriz-canvas" width="800" height="500"></canvas>
+    </div>
+    <p class="matriz-insights" id="matriz-insights"></p>
+
+    <!-- Conclusión -->
+    <div class="conclusion">
+      <h3 class="subsection-title" id="conclusion-titulo"></h3>
+      <p class="conclusion-content" id="conclusion-contenido"></p>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

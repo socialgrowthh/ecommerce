@@ -1,0 +1,28 @@
+<svg width="200" height="100" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo apilado: RAW arriba, SIDE abajo -->
+  <defs>
+    <style>
+      .logo-text {
+        fill: #FFFFFF;
+        font-family: 'Arial Black', sans-serif;
+        font-weight: 900;
+        letter-spacing: 8px;
+      }
+      .accent {
+        fill: #A6FF00;
+      }
+    </style>
+  </defs>
+
+  <!-- Fondo opcional -->
+  <rect width="200" height="100" fill="#0D0D0D"/>
+
+  <!-- RAW -->
+  <text x="100" y="40" text-anchor="middle" class="logo-text" font-size="32">RAW</text>
+
+  <!-- SIDE -->
+  <text x="100" y="75" text-anchor="middle" class="logo-text accent" font-size="32">SIDE</text>
+
+  <!-- Línea separadora -->
+  <line x1="40" y1="50" x2="160" y2="50" stroke="#A6FF00" stroke-width="1"/>
+</svg>

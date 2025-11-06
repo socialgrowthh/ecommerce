@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "grupo": "GrupoX",
+    "integrantes": [
+      "María González López",
+      "Carlos Rodríguez Martín",
+      "Laura Sánchez Torres"
+    ],
+    "fecha": "06/11/2025",
+    "curso": "2º CFGM Actividades Comerciales",
+    "modulo": "Comercio Electrónico"
+  },
+  "introduccion": {
+    "titulo": "Introducción",
+    "contenido": "RAWSIDE es una marca de streetwear premium que fusiona estética urbana con calidad textil superior, dirigida a jóvenes de 16 a 28 años que buscan diferenciarse a través de su vestimenta. Nuestro modelo de negocio online se estructura en torno a un e-commerce directo al consumidor (D2C) con estrategia de drops limitados, creando sensación de exclusividad y urgencia. La propuesta de valor se centra en prendas de diseño minimal audaz, ediciones cápsula con storytelling propio, fit cuidado y una experiencia digital impecable que abarca desde la navegación web hasta el unboxing. Buscamos construir una comunidad fiel mediante contenido de valor, colaboraciones con creadores emergentes y un programa de fidelización por niveles. El objetivo a mediano plazo es consolidar la marca en España y expandir a mercados europeos clave, manteniendo la identidad cruda y auténtica que define a RAWSIDE, mientras exploramos canales complementarios como pop-ups estratégicos y wholesale selectivo con retailers alineados a nuestros valores."
+  },
+  "canvas": {
+    "propuestaValor": {
+      "titulo": "Propuesta de Valor",
+      "items": [
+        "Calidad textil superior: algodones peinados, gramajes premium (220-280 gsm), costuras reforzadas",
+        "Diseño minimal audaz: estética cruda, limpia, con identidad visual potente y reconocible",
+        "Drops limitados: ediciones numeradas que generan exclusividad y valor de colección",
+        "Fit cuidado: tallaje estudiado, guías detalladas, patrones probados en diferentes cuerpos",
+        "Storytelling por cápsula: cada colección cuenta una historia urbana, con naming y narrativa propia",
+        "Experiencia web impecable: navegación fluida, fotografía editorial + UGC, checkout optimizado",
+        "Postventa ágil: devoluciones 30 días, respuesta 24-48h, packaging reutilizable",
+        "Sostenibilidad razonada: algodones orgánicos certificados, embalaje reciclado, transparencia en origen"
+      ]
+    },
+    "segmentosClientes": {
+      "titulo": "Segmentos de Clientes",
+      "items": [
+        "Early adopters del streetwear: 18-25 años, buscan marcas emergentes con identidad fuerte",
+        "Gymrats estéticos: fitness enthusiasts que valoran prendas versátiles gimnasio-calle",
+        "Creadores de contenido: microinfluencers y estudiantes que generan contenido visual urbano",
+        "Profesionales jóvenes urbanos: 24-28 años, buscan casual premium para lifestyle activo",
+        "Geos principales: España (Madrid, Barcelona, Valencia), expansión a Francia, Italia, Portugal",
+        "Ticket medio: €45-85 por prenda, €120-180 por pedido completo",
+        "Psicografía: valoran autenticidad, comunidad, diseño over logos, calidad sobre cantidad"
+      ]
+    },
+    "canales": {
+      "titulo": "Canales",
+      "items": [
+        "Tienda online (rawside.com): canal principal de venta, experiencia controlada end-to-end",
+        "Instagram & TikTok: contenido orgánico (lookbooks, behind the scenes, UGC repost), paid ads segmentados",
+        "Email marketing: newsletters exclusivas pre-lanzamiento, waitlists, programa de puntos",
+        "Colaboraciones con creadores: seedings, códigos descuento, embajadores micro (5-50k seguidores)",
+        "Pop-ups estratégicos: eventos trimestrales en ciudades clave para tocar producto y crear hype",
+        "Discord/Telegram: comunidad cerrada para miembros VIP, drops early access, feedback directo",
+        "Marketplaces selectivos: considerar Zalando/Asos solo para colecciones especiales con visibilidad"
+      ]
+    },
+    "relacionesClientes": {
+      "titulo": "Relaciones con Clientes",
+      "items": [
+        "Comunidad activa: Discord con canales de feedback, sneak peeks, votaciones para próximos diseños",
+        "Soporte humanizado: respuestas personales en 24-48h vía email, IG DM, WhatsApp Business",
+        "Sistema de waitlist: registro previo a drops con notificaciones exclusivas y acceso prioritario",
+        "Programa de fidelización por niveles: RAW (0-500 pts), SIDE (500-1500 pts), CORE (1500+ pts) con beneficios escalables",
+        "Contenido de valor: guías de estilo, consejos de cuidado de prendas, manifiestos de marca",
+        "Eventos exclusivos: invitaciones a pop-ups, previews privadas, meet & greets con el equipo",
+        "Co-creación: encuestas post-compra, beta testing de nuevas prendas con comunidad CORE"
+      ]
+    },
+    "fuentesIngresos": {
+      "titulo": "Fuentes de Ingresos",
+      "items": [
+        "Venta D2C online: 85% de ingresos, margen 60-65% sobre coste producción",
+        "Ediciones cápsula limitadas: drops mensuales con precio premium (+15-20% vs línea base)",
+        "Accesorios complementarios: gorras, bolsas, calcetines, stickers – margen alto (70%)",
+        "Preventas con descuento: financiación de producción, 10% off para early birds",
+        "Colaboraciones con artistas/marcas: ediciones especiales co-branded, reparto beneficios 50/50",
+        "Membresía CORE (futuro): €9.99/mes con descuentos permanentes, drops exclusivos, eventos",
+        "B2B selectivo (futuro): wholesale con concept stores urbanas, margen 40%, control de imagen"
+      ]
+    },
+    "recursosClave": {
+      "titulo": "Recursos Clave",
+      "items": [
+        "Equipo core: diseñador/a, product manager, content creator, growth marketer, customer support",
+        "Proveedores estratégicos: talleres de confección (Portugal/España), proveedores de tejidos orgánicos certificados",
+        "Stack tecnológico: Shopify Plus + apps (Klaviyo, Yotpo, Gorgias), Google Analytics 4, Meta Business Suite",
+        "Identidad de marca: logo, guías de estilo, templates, banco de fotografías, manual de voz",
+        "Propiedad intelectual: registro de marca en EUIPO, designs protegidos, dominios asegurados",
+        "Red de creadores: base de datos de 50+ microinfluencers con engagement alto y alineación cultural",
+        "Inventario y stock: control mediante ERP integrado, reposiciones ágiles según demanda real"
+      ]
+    },
+    "actividadesClave": {
+      "titulo": "Actividades Clave",
+      "items": [
+        "Diseño y desarrollo de producto: investigación de tendencias, moodboards, samplings, ajuste de patronaje",
+        "Producción de contenido: sesiones fotográficas editoriales, videos para redes, copywriting, UGC curation",
+        "Gestión de drops: planificación de calendarios, coordinación con producción, teasing progresivo",
+        "Marketing de performance: campañas en Meta Ads, Google Ads, TikTok Ads, optimización continua de ROAS",
+        "Analítica y CRO: análisis de embudos, A/B testing, optimización de fichas de producto y checkout",
+        "Atención al cliente: gestión de consultas, resolución de incidencias, seguimiento post-venta",
+        "Gestión de inventario: forecasting de demanda, coordinación con talleres, control de stock en tiempo real"
+      ]
+    },
+    "sociosClave": {
+      "titulo": "Socios Clave",
+      "items": [
+        "Talleres de confección: partners en Portugal y España con capacidad de producción ética y rápida",
+        "Proveedores textiles: distribuidores de algodones orgánicos, tejidos técnicos, etiquetas personalizadas",
+        "Operador logístico 3PL: almacenaje, picking, packing, envíos nacionales e internacionales",
+        "Pasarelas de pago: Stripe, PayPal, Klarna (pago aplazado) para maximizar conversión",
+        "Agencias de marketing: colaboración puntual para grandes campañas, fotografía, video profesional",
+        "Microinfluencers y creadores: embajadores de marca con audiencias de 5k-50k seguidores afines",
+        "Plataformas tecnológicas: Shopify, Klaviyo (email), Gorgias (soporte), Notion (gestión interna)"
+      ]
+    },
+    "estructuraCostes": {
+      "titulo": "Estructura de Costes",
+      "items": [
+        "Producción de prendas: 30-35% de ingresos (tejidos, confección, etiquetas, control calidad)",
+        "Logística y envíos: 8-10% (almacenaje 3PL, picking/packing, transporte nacional/UE)",
+        "Marketing y publicidad: 20-25% (Meta Ads, Google Ads, colaboraciones con creadores, contenido)",
+        "Plataforma y tecnología: 3-5% (Shopify, apps, hosting, herramientas de analytics)",
+        "Packaging: 2-3% (cajas personalizadas, papel de seda, stickers, bolsas reutilizables)",
+        "Personal: 15-20% (salarios equipo core, freelancers puntuales para diseño/contenido)",
+        "Otros: 5% (seguros, legal, registro de marca, imprevistos, reinversión en I+D)"
+      ]
+    }
+  },
+  "benchmarking": {
+    "titulo": "Análisis de Benchmarking",
+    "intro": "Para posicionar a RAWSIDE de forma competitiva, hemos analizado tres competidores relevantes en el segmento de streetwear premium online en Europa. La comparativa se centra en propuesta de valor, estrategia de precios, experiencia de usuario y construcción de comunidad.",
+    "competidores": [
+      {
+        "marca": "Nude Project",
+        "propuesta": "Streetwear asequible con estética minimal y drops semanales. Fuerte presencia en redes sociales.",
+        "precio": "Camisetas: €19-29 / Sudaderas: €39-59",
+        "estrategia": "Lanzamientos constantes (drops semanales), colaboraciones con influencers españoles de alto alcance.",
+        "ux": "Web rápida, checkout simple, app móvil propia. Experiencia optimizada pero estética genérica.",
+        "devoluciones": "30 días, portes de devolución a cargo del cliente (€4.95)",
+        "envio": "Gratis desde €40 (España), 3-5 días laborables. Internacional €9.95.",
+        "comunidad": "Alta presencia en IG (500k+), colaboraciones frecuentes, sin programa de fidelización estructurado."
+      },
+      {
+        "marca": "Carhartt WIP",
+        "propuesta": "Heritage workwear adaptado a streetwear. Calidad duradera, estética funcional, identidad consolidada.",
+        "precio": "Camisetas: €35-45 / Sudaderas: €89-119",
+        "estrategia": "Lanzamientos por temporada (SS/FW), colaboraciones selectas con marcas de culto.",
+        "ux": "Web profesional pero tradicional, navegación densa. Presencia en tiendas físicas fuertes.",
+        "devoluciones": "30 días, devolución gratuita online.",
+        "envio": "Gratis desde €80, 5-7 días laborables. Internacional según país.",
+        "comunidad": "Comunidad leal pero pasiva, poca interacción digital. Enfoque en eventos físicos y tiendas."
+      },
+      {
+        "marca": "Represent",
+        "propuesta": "Streetwear de lujo británico. Diseño elaborado, materiales premium, aspiracional.",
+        "precio": "Camisetas: €65-95 / Sudaderas: €150-220",
+        "estrategia": "Colecciones trimestrales, drops limitados, enfoque en exclusividad y calidad extrema.",
+        "ux": "Web premium con fotografía editorial de alta gama, experiencia de lujo digital.",
+        "devoluciones": "14 días, portes de devolución a cargo del cliente (£6.95)",
+        "envio": "Gratis desde €200, 5-8 días. Express disponible.",
+        "comunidad": "Comunidad aspiracional, colaboraciones con celebridades, sin programa de puntos."
+      },
+      {
+        "marca": "RAWSIDE",
+        "propuesta": "Streetwear premium con estética cruda y minimal. Drops limitados con storytelling. Experiencia digital impecable.",
+        "precio": "Camisetas: €35-49 / Sudaderas: €69-89",
+        "estrategia": "Drops mensuales numerados, ediciones cápsula con narrativa propia, co-creación con comunidad.",
+        "ux": "UX obsesivamente cuidada, fotografía editorial + UGC, guías de talla detalladas, checkout optimizado.",
+        "devoluciones": "30 días, devoluciones gratuitas en España y UE.",
+        "envio": "Gratis desde €50 (España), 24-48h península. UE 3-5 días.",
+        "comunidad": "Comunidad activa en Discord, programa de fidelización por niveles, eventos exclusivos, co-creación."
+      }
+    ],
+    "matriz": {
+      "titulo": "Matriz Comparativa: Precio vs. Diferenciación de Marca",
+      "ejeX": "Diferenciación de Marca (Identidad + Comunidad)",
+      "ejeY": "Precio Medio (€)",
+      "descripcionX": "Baja → Alta",
+      "descripcionY": "Bajo → Alto",
+      "posiciones": [
+        {
+          "marca": "Nude Project",
+          "x": 35,
+          "y": 25,
+          "color": "#FF6B6B"
+        },
+        {
+          "marca": "Carhartt WIP",
+          "x": 70,
+          "y": 60,
+          "color": "#4ECDC4"
+        },
+        {
+          "marca": "Represent",
+          "x": 75,
+          "y": 90,
+          "color": "#FFD93D"
+        },
+        {
+          "marca": "RAWSIDE",
+          "x": 85,
+          "y": 45,
+          "color": "#A6FF00"
+        }
+      ],
+      "insights": "RAWSIDE se posiciona en el cuadrante de alta diferenciación con precio medio-alto, ofreciendo mejor relación valor/precio que Represent mientras mantiene una identidad más fuerte y comunidad más activa que Nude Project. Carhartt WIP domina en heritage pero carece de agilidad digital y engagement con audiencias jóvenes."
+    },
+    "conclusion": {
+      "titulo": "Ventaja Competitiva de RAWSIDE",
+      "contenido": "RAWSIDE se diferencia por su enfoque híbrido: combina la agilidad y presencia digital de Nude Project con la calidad y cuidado de diseño de marcas premium como Represent, a un precio más accesible. Nuestra ventaja competitiva reside en cuatro pilares: (1) Experiencia de usuario digital obsesivamente optimizada, superando a competidores en UX, guías de talla y contenido educativo; (2) Construcción de comunidad activa mediante Discord, programa de fidelización estructurado y co-creación, ausente en la mayoría de competidores; (3) Estrategia de drops con storytelling propio, donde cada cápsula cuenta una historia urbana auténtica, no solo vende producto; (4) Balance precio-calidad superior, ofreciendo tejidos premium (220-280 gsm, algodones orgánicos) y fit cuidado a precios 30-40% inferiores a Represent. Mientras Nude Project compite en volumen y viralidad, y Represent en exclusividad aspiracional, RAWSIDE construye una marca de culto accesible con comunidad leal, posicionándose como la opción natural para jóvenes urbanos que buscan autenticidad, calidad y pertenencia sin sacrificar su presupuesto."
+    }
+  }
+}

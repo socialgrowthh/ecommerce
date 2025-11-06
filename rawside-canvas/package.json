@@ -1,0 +1,25 @@
+{
+  "name": "rawside-business-canvas",
+  "version": "1.0.0",
+  "description": "Business Model Canvas PDF generator for RAWSIDE streetwear brand",
+  "main": "src/main.js",
+  "scripts": {
+    "build": "node scripts/export-pdf.js",
+    "preview": "npx http-server src -p 3000 -o"
+  },
+  "keywords": [
+    "business-canvas",
+    "pdf",
+    "streetwear",
+    "ecommerce"
+  ],
+  "author": "RAWSIDE Team",
+  "license": "MIT",
+  "dependencies": {
+    "pdfkit": "^0.17.2",
+    "puppeteer": "^21.11.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
